@@ -1,10 +1,10 @@
 ## Old way to include blocks
 
-// in twig block
+```// in twig block
 {% if 'open' in content %}
 <div class="u-block u-block--s">
     <div class="b-content">
 {% endif %}
 
 //in md file
-{%include "login/login" with {'content': 'closeopen'}%}
+{%include "login/login" with {'content': 'closeopen'}%}```
