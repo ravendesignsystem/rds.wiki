@@ -11,8 +11,7 @@
 
 ## Not the preferred way to include a macro in an MD file
 
-```
-{% set settings = {color: 'black'} %}
+```{% set settings = {color: 'black'} %}
 {% set fields = {
     title: 'Raven Design System',
     img: {
@@ -24,6 +23,4 @@
     } 
 %}
 {% set docs = {modifier: 'b-docs-textimg'} %}
-{{ hero.textimg(settings, fields, docs) }}
-
-```
+{{ hero.textimg(settings, fields, docs) }}```
