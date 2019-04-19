@@ -24,4 +24,5 @@
     } 
 %}
 {% set docs = {modifier: 'b-docs-textimg'} %}
-{{ hero.textimg(settings, fields, docs) }}```
+{{ hero.textimg(settings, fields, docs) }}
+```
