@@ -12,4 +12,16 @@
 
 ## Not the preferred way to include a macro in an MD file
 
-##dd
+```{% set settings = {color: 'black'} %}
+{% set fields = {
+    title: 'Raven Design System',
+    img: {
+            alt: "",
+            url: ""
+    },
+    content: '<p>RDS, Carleton University\’s design system, is a living digital organism uniting campus wide teams around a common visual language. 
+              <a href="#">Learn more…</a></p>'
+    } 
+%}
+{% set docs = {modifier: 'b-docs-textimg'} %}
+{{ hero.textimg(settings, fields, docs) }}```
