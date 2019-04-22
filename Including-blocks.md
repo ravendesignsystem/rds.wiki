@@ -1,5 +1,7 @@
 # Including blocks from .md pages
 
+## textimg block
+
 ```
 {%include 'inc' with {'macro': 'textimg', 
     'color': 'black', 
