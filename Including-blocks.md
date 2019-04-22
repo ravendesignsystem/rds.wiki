@@ -4,6 +4,7 @@
 
 ```
 {%include 'inc' with {'macro': 'textimg', 
+    'color': 'grey',
     'title': 'Raven Design System',
     'img': { 
         'url': 'https://via.placeholder.com/640x480', 
