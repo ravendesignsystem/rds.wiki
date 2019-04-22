@@ -5,7 +5,10 @@
 ```
 {%include 'inc' with {'macro': 'textimg', 
     'title': 'Raven Design System',
-    'img': { 'url': 'https://via.placeholder.com/640x480', 'alt': 'Search engine'},
+    'img': { 
+        'url': 'https://via.placeholder.com/640x480', 
+        'alt': 'Search engine'
+    },
     'content': '<p>RDS, Carleton University\’s design system, is a living digital organism uniting campus wide teams around a common visual language. <a href="#">Learn more…</a></p>'
     } %}
 ```
