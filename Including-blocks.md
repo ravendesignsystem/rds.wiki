@@ -12,3 +12,5 @@
     'content': '<p>RDS, Carleton University\’s design system, is a living digital organism uniting campus wide teams around a common visual language. <a href="#">Learn more…</a></p>'
     } %}
 ```
+
+**Note:** the content var should be written in HTML.
