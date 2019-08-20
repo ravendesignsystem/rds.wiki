@@ -39,7 +39,7 @@ The above snippet will compile to:
 The markdown below with the twig include:
 
 ```twig
-For more information, view the full documentation for the{%include "link" with {'block': 'Banner'} %}
+For more information, view the full documentation for the {%include "link" with {'block': 'Banner'}%}
 ```
 
 ..turns into:
