@@ -38,7 +38,7 @@ The above snippet will compile to:
 <a href="/docs/dev/blocks/header/banner/">Banner</a>
 ```
 
-**Append the word `Block`** by passing `'Block': true` with the include:
+**Append the word 'Block'** by passing `'Block': true` with the include:
 
 ```twig
 {%include "link" with {'block': 'Banner', 'Block': true} %}
