@@ -21,3 +21,9 @@ Easily include links to a block's documentation page with the following snippet:
 ```twig
 {%include "link" with {'block': 'Banner'} %}
 ```
+
+The above snippet will compile to:
+
+```html
+<a href="/docs/dev/blocks/header/banner/">Banner block</a>
+```
