@@ -1,6 +1,6 @@
 Documenting the docs.
 
-## Linking to blocks and components docs
+## Permalinks for blocks and component docs
 
 ### Linking to component docs
 
