@@ -35,7 +35,19 @@ Easily include links to a block's documentation page with the following snippet:
 The above snippet will compile to:
 
 ```html
-<a href="/docs/dev/blocks/header/banner/">Banner block</a>
+<a href="/docs/dev/blocks/header/banner/">Banner</a>
+```
+
+**Append the word `Block`** by passing `'Block': true` with the include:
+
+```twig
+{%include "link" with {'block': 'Banner', 'Block': true} %}
+```
+
+...compiles to:
+
+```html
+<a href="/docs/dev/blocks/header/banner/">Banner Block</a>
 ```
 
 **Note**: the include use the `site.url` variable for the root so your links will work in prod and dev.
@@ -51,7 +63,3 @@ View the full documentation for the {%include "link" with {'block': 'Banner'}%}
 ..turns into:
 
 View the full documentation for the [Banner Block](/docs/dev/blocks/header/banner/).
-
----
-
-**IMPORTANT not all blocks will work just yet**! The include file doesn't have all the blocks yet. If you find one that does not work, you can add it to the file `link.twig` found in `src/layouts`.
