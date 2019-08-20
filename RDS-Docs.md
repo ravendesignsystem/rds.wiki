@@ -42,7 +42,7 @@ The above snippet will compile to:
 
 #### Example:
 
-The markdown below with the twig include:
+The markdown below, with the twig include:
 
 ```twig
 View the full documentation for the {%include "link" with {'block': 'Banner'}%}
