@@ -33,3 +33,7 @@ The above snippet will compile to:
 ```html
 <a href="/docs/dev/blocks/header/banner/">Banner block</a>
 ```
+
+#### Example
+
+For more information, view the full documentation for the [Banner Block](/docs/dev/blocks/header/banner/).
