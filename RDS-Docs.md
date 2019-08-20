@@ -47,3 +47,5 @@ View the full documentation for the {%include "link" with {'block': 'Banner'}%}
 ..turns into:
 
 View the full documentation for the [Banner Block](/docs/dev/blocks/header/banner/).
+
+**IMPORTANT**: not the include file doesn't have all the blocks yet, if you find one that does not work, you can add it to the file `link.twig` found in `src/layouts`.
