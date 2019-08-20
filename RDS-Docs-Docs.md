@@ -1,4 +1,4 @@
-## Including links blocks and components docs
+## Linking to blocks and components docs
 
 ### Linking to component docs
 
