@@ -1,3 +1,5 @@
+Documenting the docs.
+
 ## Linking to blocks and components docs
 
 ### Linking to component docs
