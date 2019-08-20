@@ -1,11 +1,15 @@
-## Including links blocks and components
+## Including links blocks and components docs
 
-Easily include inks to block and components documentation pages with the following snippet:
+### Linking to component docs
+
+Easily include links to a component's documentation page with the following snippet:
 
 ```twig
 {%include "link" with {'component': 'Badge'} %}
 ```
 
-- 
+**Note:** for now do not include spaces. 
 
-**Note: for now do not include spaces. Example `- {%include "link" with {'component': 'MenuPopup'} %}`
+```twig
+{%include "link" with {'component': 'MenuPopup'} %}
+```
