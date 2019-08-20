@@ -50,16 +50,6 @@ The above snippet will compile to:
 <a href="/docs/dev/blocks/header/banner/">Banner Block</a>
 ```
 
-**Note**: the include use the `site.url` variable for the root so your links will work in prod and dev.
+**Note**: these includes use the `site.url` variable for the root so your links will work in prod and dev.
 
-#### Example:
 
-The markdown below, with the twig include:
-
-```twig
-View the full documentation for the {%include "link" with {'block': 'Banner'}%}
-```
-
-..turns into:
-
-View the full documentation for the [Banner Block](/docs/dev/blocks/header/banner/).
