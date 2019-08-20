@@ -16,7 +16,7 @@ The above snippet will compile to:
 <a href="/docs/dev/components/badge/">Badge</a>
 ```
 
-**Note:** you can use uppercase, but for now, do not include spaces. 
+**Note:** you can use title case for two word component names, but for now, do not include spaces. 
 
 ```twig
 {%include "link" with {'component': 'MenuPopup'} %}
