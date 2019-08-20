@@ -39,9 +39,9 @@ The above snippet will compile to:
 The markdown below with the twig include:
 
 ```twig
-For more information, view the full documentation for the {%include "link" with {'block': 'Banner'}%}
+View the full documentation for the {%include "link" with {'block': 'Banner'}%}
 ```
 
 ..turns into:
 
-For more information, view the full documentation for the [Banner Block](/docs/dev/blocks/header/banner/).
+View the full documentation for the [Banner Block](/docs/dev/blocks/header/banner/).
