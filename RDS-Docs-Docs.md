@@ -34,6 +34,14 @@ The above snippet will compile to:
 <a href="/docs/dev/blocks/header/banner/">Banner block</a>
 ```
 
-#### Example
+#### Example:
+
+The markdown below with the twig include:
+
+```markdown
+For more information, view the full documentation for the{%include "link" with {'block': 'Banner'} %}
+```
+
+..turns into:
 
 For more information, view the full documentation for the [Banner Block](/docs/dev/blocks/header/banner/).
