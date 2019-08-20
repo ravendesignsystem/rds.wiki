@@ -18,10 +18,9 @@ The above snippet will compile to:
 <a href="/docs/dev/components/badge/">Badge</a>
 ```
 
-**Note:** you should use title case for two word component names and include spaces for both blocks and components. 
+**Note:** you should use title case for two word component names and include spaces for both blocks and components. For example: 
 
 ```twig
-// code below is cooll
 {%include "link" with {'component': 'Menu Popup'} %}
 ```
 
@@ -38,6 +37,8 @@ The above snippet will compile to:
 ```html
 <a href="/docs/dev/blocks/header/banner/">Banner block</a>
 ```
+
+**Note**: the include use the `site.url` variable for the root so your links will work in prod and dev.
 
 #### Example:
 
