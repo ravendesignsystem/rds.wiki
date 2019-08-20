@@ -50,6 +50,6 @@ The above snippet will compile to:
 <a href="/docs/dev/blocks/header/banner/">Banner Block</a>
 ```
 
-**Note**: these includes use the `site.url` variable for the root so your links will work in prod and dev.
+**Note**: these includes use the `site.url` variable for the href root, so your links will work in prod and dev.
 
 
