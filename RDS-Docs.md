@@ -21,7 +21,8 @@ The above snippet will compile to:
 **Note:** you should use title case for two word component names and include spaces for both blocks and components. 
 
 ```twig
-{%include "link" with {'component': 'MenuPopup'} %}
+// code below is cooll
+{%include "link" with {'component': 'Menu Popup'} %}
 ```
 
 ### Linking to block docs
