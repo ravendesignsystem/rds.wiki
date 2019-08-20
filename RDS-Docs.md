@@ -2,6 +2,8 @@ Documenting the docs.
 
 ## Permalinks for blocks and component docs
 
+Use the include below to guarantee links to a block or component's documentation never break.
+
 ### Linking to component docs
 
 Easily include links to a component's documentation page with the following snippet:
@@ -16,7 +18,7 @@ The above snippet will compile to:
 <a href="/docs/dev/components/badge/">Badge</a>
 ```
 
-**Note:** you can use title case for two word component names, but for now, do not include spaces. 
+**Note:** you should use title case for two word component names and include spaces for both blocks and components. 
 
 ```twig
 {%include "link" with {'component': 'MenuPopup'} %}
