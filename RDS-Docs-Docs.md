@@ -8,6 +8,12 @@ Easily include links to a component's documentation page with the following snip
 {%include "link" with {'component': 'Badge'} %}
 ```
 
+The above snippet will compile to:
+
+```html
+<a href="/docs/dev/components/badge/">Badge</a>
+```
+
 **Note:** for now do not include spaces. 
 
 ```twig
