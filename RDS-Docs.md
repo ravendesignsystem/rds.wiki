@@ -18,7 +18,7 @@ The above snippet will compile to:
 <a href="/docs/dev/components/badge/">Badge</a>
 ```
 
-**Note:** you should use title case for two word component names and include spaces for both blocks and components. For example: 
+**Note:** you should use title case for two-word component and block names and include spaces for both blocks and components. For example: 
 
 ```twig
 {%include "link" with {'component': 'Menu Popup'} %}
