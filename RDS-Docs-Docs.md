@@ -13,3 +13,11 @@ Easily include links to a component's documentation page with the following snip
 ```twig
 {%include "link" with {'component': 'MenuPopup'} %}
 ```
+
+### Linking to block docs
+
+Easily include links to a block's documentation page with the following snippet:
+
+```twig
+{%include "link" with {'block': 'Banner'} %}
+```
