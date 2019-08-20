@@ -38,7 +38,7 @@ The above snippet will compile to:
 
 The markdown below with the twig include:
 
-```markdown
+```twig
 For more information, view the full documentation for the{%include "link" with {'block': 'Banner'} %}
 ```
 
