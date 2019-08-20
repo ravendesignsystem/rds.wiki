@@ -52,7 +52,8 @@ View the full documentation for the {%include "link" with {'block': 'Banner'}%}
 
 View the full documentation for the [Banner Block](/docs/dev/blocks/header/banner/).
 
---
+---
+
 **Note** the word `Block` gets appended to the end.
 
 
