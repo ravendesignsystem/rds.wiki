@@ -9,7 +9,7 @@ Use the include below to guarantee links to a block or component's documentation
 Easily include links to a component's documentation page with the following snippet:
 
 ```twig
-{%include "link" with {'component': 'Badge'} %}
+{%include 'link' with {'component': 'Badge'} %}
 ```
 
 The above snippet will compile to:
@@ -21,7 +21,7 @@ The above snippet will compile to:
 **Note:** you should use title case for two-word component and block names and include spaces for both blocks and components. For example: 
 
 ```twig
-{%include "link" with {'component': 'Menu Popup'} %}
+{%include 'link' with {'component': 'Menu Popup'} %}
 ```
 
 ### Linking to block docs
@@ -29,7 +29,7 @@ The above snippet will compile to:
 Easily include links to a block's documentation page with the following snippet:
 
 ```twig
-{%include "link" with {'block': 'Banner'} %}
+{%include 'link' with {'block': 'Banner'} %}
 ```
 
 The above snippet will compile to:
@@ -41,7 +41,7 @@ The above snippet will compile to:
 **Append the word 'Block'** by passing `'Block': true` with the include:
 
 ```twig
-{%include "link" with {'block': 'Banner', 'Block': true} %}
+{%include 'link' with {'block': 'Banner', 'Block': true} %}
 ```
 
 ...compiles to:
