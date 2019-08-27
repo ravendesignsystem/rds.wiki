@@ -53,3 +53,10 @@ The above snippet will compile to:
 **Note**: these includes use the `site.url` variable for the href root, so your links will work in prod and dev.
 
 
+## Including Blocks and Components
+
+### To include a CTA button
+
+```twig
+{%include 'inc' with {'cta': 'View on Codepen', 'url': 'https://codepen.io/cuweb/pen/aboWBmd'} %}
+```
