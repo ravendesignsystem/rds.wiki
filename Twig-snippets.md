@@ -26,3 +26,26 @@
 {% set docs = {modifier: 'b-docs-textimg'} %}
 {{ hero.textimg(settings, fields, docs) }}
 ```
+
+Data
+
+```twig
+{% from "textimg/textimg.twig" import textimg %}
+{{ textimg (
+    {
+        blockColor: "grey"
+    },
+    {
+        heading: "Raven Design System",
+        img: {
+                alt: "Provide good alt text.",
+                url: "https://via.placeholder.com/640x480"
+        },
+        content: "<p>RDS, Carleton University’s design system, is a living digital organism uniting campus wide teams around a common visual language. more…</p>
+                    <p>RDS, Carleton University’s design system, is a living digital organism uniting campus wide teams around a common visual language. more…</p>"
+    },
+    {
+        content: content
+    }
+) }}
+```
