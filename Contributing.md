@@ -1,6 +1,6 @@
 Anyone can propose a new block, component or layout for RDS. However, priority is for the Carleton community.
 
-Proposals need to show that the component or pattern being suggested would be useful and unique.
+For the best success, submissions should follow the proposal template below. You don't need to answer every question. But the expectations are to submit at least one answer per section.
 
 ## New block proposal
 
