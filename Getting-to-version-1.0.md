@@ -18,3 +18,7 @@ Each issue is currently unassigned. To do a block or component review, do the fo
 - Select an issue and assign it to yourself
 - Go through each of the items in each individual checklist
 - If an item cannot be completed, make note of this as a comment and mention why it could not be completed
+
+### Additional dev work
+
+If any dev work is required, such as additional work for accessibility purposes, a feature branch off of develop is required
