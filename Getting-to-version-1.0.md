@@ -21,7 +21,7 @@ Each issue is currently unassigned. To do a block or component review, do the fo
 
 ### Additional dev work
 
-If any dev work is required, such as additional work for accessibility purposes, a feature branch off of develop is required. Each feature branch should be named to reflect the git issue number, for example `feature/GH-123`
+If any dev work is required, such as additional work for accessibility purposes, a feature branch off of develop is required, using the github issue ID as the branch name, for example `feature/GH-123`. All work relating to the issue will committed into this featured branch.
 
 ### Completing an issue
 
