@@ -25,4 +25,4 @@ If any dev work is required, such as additional work for accessibility purposes,
 
 ### Completing an issue
 
-Once an issue has been complete, add @troychaplin79 and @dannybrown as an assignee and make a comment noting that the review has been completed and is ready for final review.
+Once an issue has been complete, add `troychaplin79` and `dannybrown73` as an assignee and make a comment noting that the review has been completed and is ready for final review.
