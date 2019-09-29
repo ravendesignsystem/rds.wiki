@@ -22,3 +22,7 @@ Each issue is currently unassigned. To do a block or component review, do the fo
 ### Additional dev work
 
 If any dev work is required, such as additional work for accessibility purposes, a feature branch off of develop is required. Each feature branch should be named to reflect the git issue number, for example `feature/GH-123`
+
+### Completing an issue
+
+Once an issue has been complete, add @troychaplin79 and @dannybrown as an assignee and make a comment noting that the review has been completed and is ready for final review.
