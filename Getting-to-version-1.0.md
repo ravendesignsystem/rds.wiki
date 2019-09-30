@@ -2,7 +2,7 @@ In order to get RDS to version 1.0, a final review is required. Each block or co
 
 # Local setup of RDS
 
-Before issue can be completed, a local copy of RDS is required. To set that up, clone the RDS repo somewhere on your computer and run:
+Before issue can be completed, a local copy of RDS is required. To set that up, [clone the RDS repo](https://github.com/ravendesignsystem/rds) somewhere on your computer and run:
 
 - `npm install`
 - `composer install`
@@ -13,7 +13,7 @@ Once all dependencies are installed, you can run the watch task on RDS with the 
 
 # Review Process
 
-Each issue is currently unassigned. To do a block or component review, do the following:
+Each [issue](https://github.com/ravendesignsystem/rds/issues) is currently unassigned and prefixed with `Review: `. To do a block or component review, do the following:
 
 - Select an issue and assign it to yourself
 - Go through each of the items in each individual checklist
