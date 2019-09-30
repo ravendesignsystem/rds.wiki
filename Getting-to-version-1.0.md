@@ -13,9 +13,9 @@ Once all dependencies are installed, you can run the watch task on RDS with the 
 
 # Review Process
 
-Each [issue](https://github.com/ravendesignsystem/rds/issues) is currently unassigned and prefixed with `Review: `. To do a block or component review, do the following:
+Each issue is currently unassigned and prefixed with `Review:`. To do a block or component review, do the following:
 
-- Select an issue and assign it to yourself
+- [Select an issue](https://github.com/ravendesignsystem/rds/issues) and assign it to yourself
 - Go through each of the items in each individual checklist
 - If an item cannot be completed, make note of this as a comment and mention why it could not be completed
 
