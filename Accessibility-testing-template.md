@@ -1,6 +1,6 @@
 Use the following markup as a start point for testing blocks in tenon. Copy / paste the block you're testing into the appropriate area, most of them will live inside the `<main>` tag, but a few live inside `<header>` and `<footer>` as well.
 
-```
+```HTML
 <!doctype html>
 <html lang="en">
 
