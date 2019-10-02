@@ -6,9 +6,7 @@ Use the following markup as a start point for testing blocks in tenon. Copy / pa
 
 <head>
 	<meta charset="UTF-8">
-
 	<title>RDS Testing Template</title>
-
 	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 	<link rel="stylesheet" href="https://cu-rds.s3.amazonaws.com/rds/0.13.0/rds-cu.css" media="print" onload="this.media='all'">
 </head>
