@@ -12,7 +12,6 @@
 </head>
 
 <body>
-	<!-- A starting <header> tag is required -->
 	<header>
 		<div class="u-block u-block--full">
 		    <div class="b-masthead">
@@ -74,7 +73,6 @@
         </div> -->
 	</dialog>
 
-	<!-- Required JavaScript -->
 	<script src="https://cu-rds.s3.amazonaws.com/rds/0.13.0/rds-cu.js" crossorigin="anonymous">
 
   </body>
