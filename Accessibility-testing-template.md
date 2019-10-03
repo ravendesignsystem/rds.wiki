@@ -73,7 +73,7 @@ Use the following markup as a start point for testing blocks in tenon. Copy / pa
         </div> -->
 	</dialog>
 
-	<script src="https://cu-rds.s3.amazonaws.com/rds/0.13.0/rds-cu.js" crossorigin="anonymous" />
+	<script src="https://cu-rds.s3.amazonaws.com/rds/0.13.0/rds-cu.js" crossorigin="anonymous"></script>
 
   </body>
 </html>
