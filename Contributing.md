@@ -1,5 +1,8 @@
 Anyone can propose a new block, component or layout for RDS. However, priority is for the Carleton community.
 
+"System design is about not tackling design problems in isolation, or
+as one-offs. It’s about considering versatile solutions that can be used repeatedly and consistently throughout a product. It’s about considering versatile solutions that can be used repeatedly and consistently throughout a product." - Laying the Foundation - Andrew Couldwell
+
 For the best success, submissions should follow the proposal template below. You don't need to answer every question. But the expectations are to submit at least one answer per section. Note: you can replace the term `block` with `component` or `layout` to meet your submission.
 
 ## New block proposal
